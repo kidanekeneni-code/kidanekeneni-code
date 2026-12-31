@@ -21,31 +21,31 @@ I'm **Keneni**, a 3rd-year Computer Science student at **Haramaya University**. 
 
 ---
 
-## 🗺️ My world, in one map
+## 🌌 KENENI OS — my world, one constellation
 
-```mermaid
-flowchart LR
-    K(["👋 Keneni Kidane"]) --> A["📱 Android apps"]
-    K --> W["🌐 Web"]
-    K --> D["🖥️ Desktop & tools"]
-    K --> L["🎓 Learning in public"]
-    A --> P["💰 PocketNest<br/>bank + Telebirr SMS finance"]
-    A --> O["🎵 oroLyrics<br/>timed Oromo lyrics"]
-    A --> R["📐 RoomFit · 🛡️ Sentinel · 🎯 Focus"]
-    W --> PF["✨ Portfolio"]
-    W --> IC["🧭 Internship Compass"]
-    W --> BM["🎹 Biiftu Music Center"]
-    W --> HL["🍽️ Haramaya Lounges"]
-    W --> DM["🏠 Dealer Marketplace<br/>client project"]
-    D --> PR["📺 PC Remote<br/>phone controls PC"]
-    D --> V["🧊 Vision 3D Explorer"]
-    L --> JS["📦 keneni-data-structures<br/>on npm"]
-    L --> CPP["⚙️ C++ · Java · OOP"]
-    click P "https://github.com/kidanekeneni-code/pocketnest"
-    click PF "https://kenenikidane.vercel.app"
-    click IC "https://github.com/kidanekeneni-code/internship-compass"
-    click PR "https://github.com/kidanekeneni-code/pc-remote-app"
-```
+<div align="center">
+  <img src="./assets/world-map.svg" alt="Keneni OS constellation map — PocketNest, Portfolio, Internship Compass, PC Remote, Biiftu, Haramaya Lounges and more, orbiting one core" width="100%"/>
+</div>
+
+### 🌀 Tap a portal to enter
+
+<div align="center">
+
+<a href="https://github.com/kidanekeneni-code/pocketnest"><img src="./assets/portal-pocketnest.svg" alt="PocketNest" width="32%"/></a>
+<a href="https://kenenikidane.vercel.app"><img src="./assets/portal-portfolio.svg" alt="Portfolio" width="32%"/></a>
+<a href="https://internship-compass-ochre.vercel.app"><img src="./assets/portal-compass.svg" alt="Internship Compass" width="32%"/></a>
+
+<a href="https://github.com/kidanekeneni-code/pc-remote-app"><img src="./assets/portal-pcremote.svg" alt="PC Remote" width="32%"/></a>
+<a href="https://github.com/kidanekeneni-code/biiftu-music-center"><img src="./assets/portal-biiftu.svg" alt="Biiftu Music Center" width="32%"/></a>
+<a href="https://github.com/kidanekeneni-code/haramaya-lounges"><img src="./assets/portal-lounges.svg" alt="Haramaya Lounges" width="32%"/></a>
+
+<a href="https://github.com/kidanekeneni-code/oromo-lyrics"><img src="./assets/portal-orolyrics.svg" alt="oroLyrics" width="32%"/></a>
+<a href="https://github.com/kidanekeneni-code/vision-3d-explorer"><img src="./assets/portal-vision.svg" alt="Vision 3D Explorer" width="32%"/></a>
+<a href="https://github.com/kidanekeneni-code/futuristic-countdown-timer"><img src="./assets/portal-countdown.svg" alt="Futuristic Countdown" width="32%"/></a>
+
+</div>
+
+<img src="./assets/divider.svg" alt="" width="100%"/>
 
 ---
 
@@ -100,7 +100,7 @@ flowchart LR
 
 </details>
 
----
+<img src="./assets/divider.svg" alt="" width="100%"/>
 
 ## 🧰 My toolbox
 
@@ -125,7 +125,7 @@ flowchart LR
 
 </div>
 
----
+<img src="./assets/divider.svg" alt="" width="100%"/>
 
 ## 📊 The numbers
 
@@ -148,7 +148,7 @@ flowchart LR
   <img src="https://raw.githubusercontent.com/kidanekeneni-code/kidanekeneni-code/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" width="100%"/>
 </div>
 
----
+<img src="./assets/divider.svg" alt="" width="100%"/>
 
 ## 🎹 Beyond code
 

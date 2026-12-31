@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 112" width="380" height="112" role="img" aria-label="Countdown">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#04101F"/><stop offset="1" stop-color="#0A2E4F"/></linearGradient>
+<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="380" height="112" rx="20"/></clipPath></defs>
+<style>.ring{fill:none;stroke:#F59E71;stroke-width:1.6;stroke-dasharray:6 8;transform-origin:56px 56px;animation:spin 9s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.shine{animation:sh 3.6s ease-in-out infinite}@keyframes sh{0%,55%{transform:translateX(-220px) skewX(-18deg)}90%,100%{transform:translateX(520px) skewX(-18deg)}}
+.arrow{animation:arr 1.6s ease-in-out infinite}@keyframes arr{0%,100%{transform:translateX(0);opacity:.6}50%{transform:translateX(7px);opacity:1}}
+.dot{animation:blink 1.5s steps(2) infinite}@keyframes blink{50%{opacity:.15}}</style>
+<g clip-path="url(#c)"><rect width="380" height="112" fill="url(#g)"/>
+<circle cx="56" cy="56" r="34" fill="none" stroke="#F59E71" stroke-opacity=".35"/>
+<circle class="ring" cx="56" cy="56" r="27"/>
+<text x="56" y="66" text-anchor="middle" font-size="27">⏳</text>
+<text x="108" y="50" font-family="Segoe UI,Arial" font-weight="800" font-size="21" fill="#fff">Countdown</text>
+<text x="108" y="76" font-family="Consolas,monospace" font-size="13" fill="#F59E71">wishes + fireworks</text>
+<circle class="dot" cx="342" cy="28" r="5" fill="#7DF9C6"/>
+<text class="arrow" x="330" y="82" font-size="24" fill="#F59E71">➜</text>
+<rect class="shine" x="0" y="0" width="90" height="112" fill="url(#shine)"/></g>
+<rect x="1.5" y="1.5" width="377" height="109" rx="20" fill="none" stroke="#F59E71" stroke-width="2.4"/></svg>
