@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 418" width="1200" height="418" role="img" aria-label="Top languages by repository">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#02060D"/><stop offset=".55" stop-color="#0A2E4F"/><stop offset="1" stop-color="#02060D"/></linearGradient></defs>
+<rect width="1200" height="418" rx="24" fill="url(#g)"/>
+<text x="44" y="52" font-family="Consolas,monospace" font-size="17" letter-spacing="3" fill="#7DF9C6">// LANGUAGE CORE — BY REPOSITORY</text>
+<text x="44" y="106" font-family="Segoe UI,Arial" font-weight="700" font-size="17" fill="#fff">TypeScript</text>
+<rect x="220" y="86" width="760" height="24" rx="12" fill="#06182B" stroke="#2A6B8F"/>
+<rect x="220" y="86" height="24" rx="12" fill="#3178C6"><animate attributeName="width" values="0;296;296" keyTimes="0;.55;1" dur="4s" begin="0.00s" repeatCount="indefinite"/></rect>
+<text x="1005" y="105" font-family="Consolas,monospace" font-size="15" fill="#3178C6">7 repos · 39%</text><text x="44" y="150" font-family="Segoe UI,Arial" font-weight="700" font-size="17" fill="#fff">JavaScript</text>
+<rect x="220" y="130" width="760" height="24" rx="12" fill="#06182B" stroke="#2A6B8F"/>
+<rect x="220" y="130" height="24" rx="12" fill="#F7DF1E"><animate attributeName="width" values="0;169;169" keyTimes="0;.55;1" dur="4s" begin="0.25s" repeatCount="indefinite"/></rect>
+<text x="1005" y="149" font-family="Consolas,monospace" font-size="15" fill="#F7DF1E">4 repos · 22%</text><text x="44" y="194" font-family="Segoe UI,Arial" font-weight="700" font-size="17" fill="#fff">HTML</text>
+<rect x="220" y="174" width="760" height="24" rx="12" fill="#06182B" stroke="#2A6B8F"/>
+<rect x="220" y="174" height="24" rx="12" fill="#E34F26"><animate attributeName="width" values="0;84;84" keyTimes="0;.55;1" dur="4s" begin="0.50s" repeatCount="indefinite"/></rect>
+<text x="1005" y="193" font-family="Consolas,monospace" font-size="15" fill="#E34F26">2 repos · 11%</text><text x="44" y="238" font-family="Segoe UI,Arial" font-weight="700" font-size="17" fill="#fff">Kotlin</text>
+<rect x="220" y="218" width="760" height="24" rx="12" fill="#06182B" stroke="#2A6B8F"/>
+<rect x="220" y="218" height="24" rx="12" fill="#7F52FF"><animate attributeName="width" values="0;84;84" keyTimes="0;.55;1" dur="4s" begin="0.75s" repeatCount="indefinite"/></rect>
+<text x="1005" y="237" font-family="Consolas,monospace" font-size="15" fill="#7F52FF">2 repos · 11%</text><text x="44" y="282" font-family="Segoe UI,Arial" font-weight="700" font-size="17" fill="#fff">CSS</text>
+<rect x="220" y="262" width="760" height="24" rx="12" fill="#06182B" stroke="#2A6B8F"/>
+<rect x="220" y="262" height="24" rx="12" fill="#1572B6"><animate attributeName="width" values="0;42;42" keyTimes="0;.55;1" dur="4s" begin="1.00s" repeatCount="indefinite"/></rect>
+<text x="1005" y="281" font-family="Consolas,monospace" font-size="15" fill="#1572B6">1 repos · 6%</text><text x="44" y="326" font-family="Segoe UI,Arial" font-weight="700" font-size="17" fill="#fff">C++</text>
+<rect x="220" y="306" width="760" height="24" rx="12" fill="#06182B" stroke="#2A6B8F"/>
+<rect x="220" y="306" height="24" rx="12" fill="#00599C"><animate attributeName="width" values="0;42;42" keyTimes="0;.55;1" dur="4s" begin="1.25s" repeatCount="indefinite"/></rect>
+<text x="1005" y="325" font-family="Consolas,monospace" font-size="15" fill="#00599C">1 repos · 6%</text><text x="44" y="370" font-family="Segoe UI,Arial" font-weight="700" font-size="17" fill="#fff">Java</text>
+<rect x="220" y="350" width="760" height="24" rx="12" fill="#06182B" stroke="#2A6B8F"/>
+<rect x="220" y="350" height="24" rx="12" fill="#ED8B00"><animate attributeName="width" values="0;42;42" keyTimes="0;.55;1" dur="4s" begin="1.50s" repeatCount="indefinite"/></rect>
+<text x="1005" y="369" font-family="Consolas,monospace" font-size="15" fill="#ED8B00">1 repos · 6%</text><rect x="1.5" y="1.5" width="1197" height="415" rx="24" fill="none" stroke="#2A6B8F" stroke-width="2"/></svg>
