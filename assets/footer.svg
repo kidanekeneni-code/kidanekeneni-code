@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="Thanks for stopping by">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#002B4C"/><stop offset="1" stop-color="#F59E71"/></linearGradient></defs>
+<style>.w{animation:wave 6s ease-in-out infinite}@keyframes wave{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}.t{font:700 30px 'Segoe UI',Arial,sans-serif;fill:#C0EBFF}</style>
+<path class="w" d="M0 70 Q150 20 300 70 T600 70 T900 70 T1200 70 V150 H0 Z" fill="url(#g)" opacity=".9"/>
+<text x="600" y="112" text-anchor="middle" class="t">Thanks for stopping by!</text></svg>

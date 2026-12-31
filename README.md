@@ -3,7 +3,7 @@
 <img src="./assets/banner.svg" alt="Keneni Kidane — I build software: web, Android and desktop" width="100%"/>
 
 <a href="https://kenenikidane.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=F59E71&center=true&vCenter=true&width=760&lines=I+build+apps+people+actually+use;PocketNest+%E2%80%94+your+money+nest+in+your+pocket;Web+%C2%B7+Android+%C2%B7+Desktop+%C2%B7+3D;From+Haramaya%2C+Ethiopia+%F0%9F%87%AA%F0%9F%87%B9" alt="Typing intro"/>
+  <img src="./assets/typing.svg" alt="Typing intro" width="760"/>
 </a>
 
 <p>
@@ -18,6 +18,10 @@
 I'm **Keneni**, a 3rd-year Computer Science student at **Haramaya University**. I don't just do class projects — I ship real software: an offline finance app people download, websites for real centres and clients, tools that control my PC from my phone, and experiments with 3D and music. Everything here is built to be used, not just looked at.
 
 > 🎯 **Right now:** growing [PocketNest](https://github.com/kidanekeneni-code/pocketnest), building with friends, and learning backend properly — one real project at a time.
+
+<div align="center">
+  <img src="./assets/terminal.svg" alt="Keneni OS terminal — whoami, status and mission, with a live radar over Haramaya" width="100%"/>
+</div>
 
 <img src="./assets/divider.svg" alt="" width="100%"/>
 
@@ -134,6 +138,12 @@ I'm **Keneni**, a 3rd-year Computer Science student at **Haramaya University**. 
 
 </div>
 
+### 🏙️ My contribution city — in 3D
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/kidanekeneni-code/kidanekeneni-code/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution city" width="100%"/>
+</div>
+
 ### 🐍 Watch the snake eat my contributions
 
 <div align="center">
@@ -166,6 +176,6 @@ I'm **Keneni**, a 3rd-year Computer Science student at **Haramaya University**. 
 
 **[Portfolio](https://kenenikidane.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/keneni-kidane-74883536b)** · **[Telegram](https://t.me/Keneniki)**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:002B4C,100:F59E71&height=110&section=footer&text=Thanks%20for%20stopping%20by!&fontSize=24&fontColor=C0EBFF&animation=fadeIn" alt="Thanks for stopping by" width="100%"/>
+<img src="./assets/footer.svg" alt="Thanks for stopping by" width="100%"/>
 
 </div>
