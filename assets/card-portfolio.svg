@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 180" width="560" height="180" role="img" aria-label="Portfolio">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#02060D"/><stop offset=".6" stop-color="#06182B"/><stop offset="1" stop-color="#0A2E4F"/></linearGradient>
+<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#C0EBFF" stroke-opacity=".06"/></pattern>
+<clipPath id="c"><rect width="560" height="180" rx="22"/></clipPath></defs>
+<style>.ring{fill:none;stroke:#C0EBFF;stroke-width:1.7;stroke-dasharray:7 9;transform-origin:60px 72px;animation:spin 10s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.shine{animation:sh 4.2s ease-in-out infinite}@keyframes sh{0%,55%{transform:translateX(-240px) skewX(-18deg)}92%,100%{transform:translateX(680px) skewX(-18deg)}}
+.arrow{animation:arr 1.6s ease-in-out infinite}@keyframes arr{0%,100%{transform:translateX(0);opacity:.55}50%{transform:translateX(8px);opacity:1}}
+.dot{animation:blink 1.5s steps(2) infinite}@keyframes blink{50%{opacity:.15}}
+.pulse{animation:pu 3s ease-in-out infinite;transform-origin:60px 72px}@keyframes pu{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}</style>
+<g clip-path="url(#c)"><rect width="560" height="180" fill="url(#g)"/><rect width="560" height="180" fill="url(#grid)"/>
+<circle cx="60" cy="72" r="46" fill="#C0EBFF" opacity=".12"/><g class="pulse"><circle cx="60" cy="72" r="36" fill="#06182B" stroke="#C0EBFF" stroke-width="2.2"/></g>
+<circle class="ring" cx="60" cy="72" r="43"/>
+<text x="60" y="83" text-anchor="middle" font-size="30">✨</text>
+<text x="118" y="48" font-family="Segoe UI,Arial" font-weight="800" font-size="24" fill="#fff">Portfolio</text>
+<text x="118" y="70" font-family="Consolas,monospace" font-size="12.5" letter-spacing="1.5" fill="#C0EBFF">🌐 LIVE SITE</text>
+<text x="118" y="92" font-family="Segoe UI,Arial" font-size="15.5" fill="#CDEFFF">My home on the web. Projects, skills,</text><text x="118" y="116" font-family="Segoe UI,Arial" font-size="15.5" fill="#CDEFFF">and a string K that draws itself.</text>
+<circle class="dot" cx="526" cy="30" r="5.5" fill="#7DF9C6"/>
+<text class="arrow" x="502" y="156" font-size="26" fill="#C0EBFF">➜</text>
+<rect class="shine" width="100" height="180" fill="url(#shine)"/>
+<path d="M18 42 V18 H42 M518 18 H542 V42 M542 138 V162 H518 M42 162 H18 V138" fill="none" stroke="#C0EBFF" stroke-width="2.6" opacity=".75"/></g>
+<rect x="1.5" y="1.5" width="557" height="177" rx="22" fill="none" stroke="#C0EBFF" stroke-width="2.2"/></svg>

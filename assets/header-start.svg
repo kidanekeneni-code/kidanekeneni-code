@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" width="1200" height="96"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#02060D"/><stop offset=".55" stop-color="#0A2E4F"/><stop offset="1" stop-color="#02060D"/></linearGradient><linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#C0EBFF"/><stop offset="1" stop-color="#F59E71"/></linearGradient></defs>
+<style>.scan{animation:s 5s ease-in-out infinite}@keyframes s{0%,100%{transform:translateX(0)}50%{transform:translateX(1120px)}}.blink{animation:b 1.4s steps(2) infinite}@keyframes b{50%{opacity:.15}}</style>
+<rect width="1200" height="96" rx="20" fill="url(#g)"/><rect class="scan" x="40" width="2.5" height="96" fill="#7DF9C6" opacity=".5"/>
+<text x="44" y="58" font-family="Segoe UI,Arial" font-weight="800" font-size="34" letter-spacing="3" fill="#fff">⭐ START HERE</text>
+<text x="1156" y="58" text-anchor="end" font-family="Consolas,monospace" font-size="15" letter-spacing="2" fill="#7DF9C6">// FLAGSHIP SYSTEMS <tspan class="blink">●</tspan></text>
+<rect x="44" y="74" width="260" height="4" rx="2" fill="url(#a)"/><rect x="1.5" y="1.5" width="1197" height="93" rx="20" fill="none" stroke="#2A6B8F" stroke-width="2"/></svg>

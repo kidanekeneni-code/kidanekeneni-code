@@ -19,7 +19,7 @@ I'm **Keneni**, a 3rd-year Computer Science student at **Haramaya University**. 
 
 > 🎯 **Right now:** growing [PocketNest](https://github.com/kidanekeneni-code/pocketnest), building with friends, and learning backend properly — one real project at a time.
 
----
+<img src="./assets/divider.svg" alt="" width="100%"/>
 
 ## 🌌 KENENI OS — my world, one constellation
 
@@ -49,28 +49,34 @@ I'm **Keneni**, a 3rd-year Computer Science student at **Haramaya University**. 
 
 ---
 
-## ⭐ Start here
+<img src="./assets/header-start.svg" alt="Start here — flagship systems" width="100%"/>
 
-| | Project | What it does | Try it |
-|---|---|---|---|
-| 💰 | **[PocketNest](https://github.com/kidanekeneni-code/pocketnest)** | Offline Android finance app. Reads bank + Telebirr SMS, tracks balance per SIM, explains your spending. Your data never leaves your phone. | [⬇️ Download APK](https://github.com/kidanekeneni-code/pocketnest/releases/latest/download/PocketNest.apk) |
-| ✨ | **[Portfolio](https://github.com/kidanekeneni-code/keneni-portfolio)** | My home on the web — projects, skills, experience, and a string-drawn K that draws itself. | [🌐 Live site](https://kenenikidane.vercel.app) |
-| 🧭 | **[Internship Compass](https://github.com/kidanekeneni-code/internship-compass)** | Real internships & scholarships for Ethiopian students — check eligibility, track applications. | [🌐 Live site](https://internship-compass-ochre.vercel.app) |
-| 📺 | **[PC Remote](https://github.com/kidanekeneni-code/pc-remote-app)** | Control your PC from your phone over Tailscale — touchpad, keyboard, media, apps, live stats, power. One-command installer for everyone. | [📦 Install](https://github.com/kidanekeneni-code/pc-remote-app) |
-| 🎹 | **[Biiftu Music Center](https://github.com/kidanekeneni-code/biiftu-music-center)** | Website for a real music training centre in Dembi Dollo — courses, rental, dashboards. Afaan Oromoo, Amharic & English. | [💻 Code](https://github.com/kidanekeneni-code/biiftu-music-center) |
-| 🍽️ | **[Haramaya Lounges](https://github.com/kidanekeneni-code/haramaya-lounges)** | Campus lounges system from our SRS — menus, prices, availability, offers, ratings, contract balance, map directions. | [💻 Code](https://github.com/kidanekeneni-code/haramaya-lounges) |
+<div align="center">
+
+<a href="https://github.com/kidanekeneni-code/pocketnest/releases/latest/download/PocketNest.apk"><img src="./assets/card-pocketnest.svg" alt="PocketNest — download APK" width="49%"/></a>
+<a href="https://kenenikidane.vercel.app"><img src="./assets/card-portfolio.svg" alt="Portfolio — live" width="49%"/></a>
+
+<a href="https://internship-compass-ochre.vercel.app"><img src="./assets/card-compass.svg" alt="Internship Compass — live" width="49%"/></a>
+<a href="https://github.com/kidanekeneni-code/pc-remote-app"><img src="./assets/card-pcremote.svg" alt="PC Remote" width="49%"/></a>
+
+<a href="https://github.com/kidanekeneni-code/biiftu-music-center"><img src="./assets/card-biiftu.svg" alt="Biiftu Music Center" width="49%"/></a>
+<a href="https://github.com/kidanekeneni-code/haramaya-lounges"><img src="./assets/card-lounges.svg" alt="Haramaya Lounges" width="49%"/></a>
+
+</div>
 
 <details>
 <summary><b>📱 More Android apps — tap to open</b></summary>
 <br/>
 
-| | Project | What it does |
-|---|---|---|
-| 🎵 | **[oroLyrics](https://github.com/kidanekeneni-code/oromo-lyrics)** | Mobile music player with timed Oromo lyrics (.lrc), transpose and scale detection. |
-| 🎯 | **[Focus](https://github.com/kidanekeneni-code/focus-study-app)** | Offline study app — focus timer, tasks, plan, notes, courses and exams. |
-| 📐 | **[RoomFit](https://github.com/kidanekeneni-code/roomfit)** | AR room measurement in metres, bed/furniture fit checker, live wall paint preview. Offline, no account. |
-| 🛡️ | **[Sentinel](https://github.com/kidanekeneni-code/sentinel-security-suite)** | PC + Android diagnostics and security monitor — USB, Wi-Fi, Bluetooth, file/APK scans, and fix-it guides when something fails. |
-| 🤝 | **[DealCore](https://github.com/kidanekeneni-code/dealcore)** | Marketplace matching for Ethiopia — post a listing, get matched with buyers and workers, chat in the app. |
+<div align="center">
+
+<a href="https://github.com/kidanekeneni-code/oromo-lyrics"><img src="./assets/card-orolyrics.svg" alt="oroLyrics" width="32%"/></a>
+<a href="https://github.com/kidanekeneni-code/focus-study-app"><img src="./assets/card-focus.svg" alt="Focus" width="32%"/></a>
+<a href="https://github.com/kidanekeneni-code/roomfit"><img src="./assets/card-roomfit.svg" alt="RoomFit" width="32%"/></a>
+
+<a href="https://github.com/kidanekeneni-code/sentinel-security-suite"><img src="./assets/card-sentinel.svg" alt="Sentinel" width="32%"/></a>
+<a href="https://github.com/kidanekeneni-code/dealcore"><img src="./assets/card-dealcore.svg" alt="DealCore" width="32%"/></a>
+</div>
 
 </details>
 
@@ -78,13 +84,15 @@ I'm **Keneni**, a 3rd-year Computer Science student at **Haramaya University**. 
 <summary><b>🌐 More web & client work — tap to open</b></summary>
 <br/>
 
-| | Project | What it does |
-|---|---|---|
-| 🏠 | **[Dealer Marketplace](https://github.com/kidanekeneni-code/dealer-marketplace)** | Full-stack real estate & vehicle marketplace for a client — listings, accounts, saved items, appointments, admin dashboard. Next.js, Express, Supabase. |
-| 🧊 | **[Vision](https://github.com/kidanekeneni-code/vision-3d-explorer)** | Interactive 3D explorer — open a smartphone in 3D, explode it into parts, learn how each part works. |
-| 🌸 | **[Floral Flossy](https://github.com/kidanekeneni-code/floral-flossy)** | Animated plant shop demo — scrolling product rail, product detail overlay, keyboard navigation. |
-| 📸 | **[Harar Photo Shop](https://github.com/kidanekeneni-code/harar-photo-shop)** | Simple photo shop website in plain HTML, CSS and JavaScript — services, gallery, pricing, contact. |
-| ⏳ | **[Futuristic Countdown](https://github.com/kidanekeneni-code/futuristic-countdown-timer)** | A normal timer felt too boring — stars, glowing rings, wishes and fireworks while you wait. |
+<div align="center">
+
+<a href="https://github.com/kidanekeneni-code/dealer-marketplace"><img src="./assets/card-dealer.svg" alt="Dealer Marketplace" width="32%"/></a>
+<a href="https://github.com/kidanekeneni-code/vision-3d-explorer"><img src="./assets/card-vision.svg" alt="Vision 3D" width="32%"/></a>
+<a href="https://github.com/kidanekeneni-code/floral-flossy"><img src="./assets/card-floral.svg" alt="Floral Flossy" width="32%"/></a>
+
+<a href="https://github.com/kidanekeneni-code/harar-photo-shop"><img src="./assets/card-photoshop.svg" alt="Harar Photo Shop" width="32%"/></a>
+<a href="https://github.com/kidanekeneni-code/futuristic-countdown-timer"><img src="./assets/card-countdown.svg" alt="Futuristic Countdown" width="32%"/></a>
+</div>
 
 </details>
 
@@ -92,17 +100,19 @@ I'm **Keneni**, a 3rd-year Computer Science student at **Haramaya University**. 
 <summary><b>🎓 Learning in public — tap to open</b></summary>
 <br/>
 
-| | Project | What it does |
-|---|---|---|
-| 📦 | **[javascript-data-structures](https://github.com/kidanekeneni-code/javascript-data-structures)** | Stack, Queue, Linked List, PriorityQueue, BinarySearchTree — tested, with CI. Published on npm as `keneni-data-structures`. |
-| ⚙️ | **[gpa-campus-navigation](https://github.com/kidanekeneni-code/gpa-campus-navigation)** | Student GPA and campus navigation in C++ — grades, pass/fail checks, Haramaya University map navigation. |
-| 🔺 | **[oop-area-calculator](https://github.com/kidanekeneni-code/oop-area-calculator)** | Java OOP — classes, inheritance, interfaces and custom exceptions calculating shape areas. |
+<div align="center">
+
+<a href="https://github.com/kidanekeneni-code/javascript-data-structures"><img src="./assets/card-datastructures.svg" alt="Data Structures" width="32%"/></a>
+<a href="https://github.com/kidanekeneni-code/gpa-campus-navigation"><img src="./assets/card-gpa.svg" alt="GPA Campus Navigation" width="32%"/></a>
+<a href="https://github.com/kidanekeneni-code/oop-area-calculator"><img src="./assets/card-oop.svg" alt="OOP Area Calculator" width="32%"/></a>
+
+</div>
 
 </details>
 
 <img src="./assets/divider.svg" alt="" width="100%"/>
 
-## 🧰 My toolbox
+<img src="./assets/header-toolbox.svg" alt="Toolbox" width="100%"/>
 
 <div align="center">
 
@@ -127,7 +137,7 @@ I'm **Keneni**, a 3rd-year Computer Science student at **Haramaya University**. 
 
 <img src="./assets/divider.svg" alt="" width="100%"/>
 
-## 📊 The numbers
+<img src="./assets/header-numbers.svg" alt="The numbers — live telemetry" width="100%"/>
 
 <div align="center">
 
@@ -150,7 +160,7 @@ I'm **Keneni**, a 3rd-year Computer Science student at **Haramaya University**. 
 
 <img src="./assets/divider.svg" alt="" width="100%"/>
 
-## 🎹 Beyond code
+<img src="./assets/header-beyond.svg" alt="Beyond code" width="100%"/>
 
 - 🎹 I play **keyboard** and have mixed sound at church for about **7 years** — music is where my patience for detail comes from.
 - 🗣️ I care about software in **Afaan Oromoo and Amharic**, not only English. If it doesn't work for people here, it doesn't work.
@@ -166,7 +176,7 @@ I'm **Keneni**, a 3rd-year Computer Science student at **Haramaya University**. 
 </div>
 </details>
 
----
+<img src="./assets/divider.svg" alt="" width="100%"/>
 
 <div align="center">
 
