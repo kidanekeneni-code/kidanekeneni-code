@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <rect width="1000" height="1000" fill="#000"/>
+  <style>
+    .line{fill:none;stroke:#fff;stroke-width:11;stroke-linecap:round;stroke-linejoin:round}
+    #tail{stroke-dasharray:255;stroke-dashoffset:255;animation:tail 6.2s ease infinite}
+    #upper{stroke-dasharray:1000;stroke-dashoffset:1000;animation:upper 6.2s ease-in-out infinite}
+    #lower{stroke-dasharray:1000;stroke-dashoffset:1000;animation:lower 6.2s ease-in-out infinite}
+    @keyframes tail{0%{stroke-dashoffset:255;opacity:1}6%{stroke-dashoffset:0;opacity:1}
+      15%{stroke-dashoffset:0;opacity:0}100%{stroke-dashoffset:0;opacity:0}}
+    @keyframes upper{0%,6%{stroke-dashoffset:1000}36%,100%{stroke-dashoffset:0}}
+    @keyframes lower{0%,41%{stroke-dashoffset:1000}72%,100%{stroke-dashoffset:0}}
+  </style>
+  <line id="tail" class="line" x1="180" y1="465" x2="435" y2="465"/>
+  <path id="upper" class="line" pathLength="1000" d="M 435 465 L 612 306 C 640 282 682 292 690 330 C 697 363 672 392 640 416 C 592 452 522 492 462 490 C 436 486 422 470 422 442 L 422 342 C 422 308 406 284 376 284 C 346 284 330 308 330 348 L 330 402 C 330 458 354 494 394 493 C 414 492 428 480 435 465"/>
+  <path id="lower" class="line" pathLength="1000" d="M 435 535 L 612 694 C 640 718 682 708 690 670 C 697 637 672 608 640 584 C 592 548 522 508 462 510 C 436 514 422 530 422 558 L 422 658 C 422 692 406 716 376 716 C 346 716 330 692 330 652 L 330 598 C 330 542 354 506 394 507 C 414 508 428 520 435 535"/>
+</svg>
