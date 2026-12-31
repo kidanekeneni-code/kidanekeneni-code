@@ -138,10 +138,10 @@ I'm **Keneni**, a 3rd-year Computer Science student at **Haramaya University**. 
 
 </div>
 
-### 🏙️ My contribution city — in 3D
+### 🏙️ Keneni City — every tower is a shipped project
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/kidanekeneni-code/kidanekeneni-code/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution city" width="100%"/>
+  <img src="./assets/city.svg" alt="Keneni City skyline — PocketNest, Portfolio, Compass, PC Remote and more" width="100%"/>
 </div>
 
 ### 🐍 Watch the snake eat my contributions
@@ -158,6 +158,10 @@ I'm **Keneni**, a 3rd-year Computer Science student at **Haramaya University**. 
 - 🗣️ I care about software in **Afaan Oromoo and Amharic**, not only English. If it doesn't work for people here, it doesn't work.
 - 🔒 I like **offline-first** apps: your data on your phone, no account, no tracking.
 - 🤝 Building with friends teaches me more than building alone.
+
+<div align="center">
+  <img src="./assets/equalizer.svg" alt="Animated keyboard equalizer" width="760"/>
+</div>
 
 <details>
 <summary><b>✨ The K that draws itself — tap to watch</b></summary>
