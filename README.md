@@ -131,8 +131,8 @@ flowchart LR
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kidanekeneni-code&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=050505&title_color=F59E71&icon_color=C0EBFF&text_color=FFFFFF" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kidanekeneni-code&layout=compact&hide_border=true&bg_color=050505&title_color=F59E71&text_color=FFFFFF" alt="Top languages"/>
+<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=kidanekeneni-code&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=050505&title_color=F59E71&icon_color=C0EBFF&text_color=FFFFFF" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=kidanekeneni-code&layout=compact&hide_border=true&bg_color=050505&title_color=F59E71&text_color=FFFFFF" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=kidanekeneni-code&hide_border=true&background=050505&ring=F59E71&fire=F59E71&currStreakLabel=C0EBFF&sideLabels=C0EBFF&dates=FFFFFF" alt="Contribution streak"/>
 
