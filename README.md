@@ -28,7 +28,7 @@ I'm **Keneni**, a 3rd-year Computer Science student at **Haramaya University**. 
 ## 🌌 KENENI OS — my world, one constellation
 
 <div align="center">
-  <img src="./assets/world-map.svg" alt="Keneni OS constellation map — PocketNest, Portfolio, Internship Compass, PC Remote, Biiftu, Haramaya Lounges and more, orbiting one core" width="100%"/>
+  <img src="./assets/world-map.svg" alt="Keneni OS constellation map — PocketNest, Portfolio, Internship Compass, PC Remote, Biiftu, Haramaya Lounges, Fixora Academy and more, orbiting one core" width="100%"/>
 </div>
 
 <img src="./assets/divider.svg" alt="" width="100%"/>
@@ -78,6 +78,7 @@ I'm **Keneni**, a 3rd-year Computer Science student at **Haramaya University**. 
 
 <a href="https://github.com/kidanekeneni-code/harar-photo-shop"><img src="./assets/card-photoshop.svg" alt="Harar Photo Shop" width="32%"/></a>
 <a href="https://github.com/kidanekeneni-code/futuristic-countdown-timer"><img src="./assets/card-countdown.svg" alt="Futuristic Countdown" width="32%"/></a>
+<img src="./assets/card-fixora.svg" alt="Fixora Academy — learn to fix PC and phone, in development" width="32%"/>
 </div>
 
 </details>
@@ -128,6 +129,8 @@ I'm **Keneni**, a 3rd-year Computer Science student at **Haramaya University**. 
 <div align="center">
 
 <img src="./assets/telemetry.svg" alt="GitHub telemetry — repos, followers, stars" width="100%"/>
+
+🏆 **GitHub Achievements:** [YOLO](https://github.com/kidanekeneni-code?tab=achievements) — unlocked Dec 27, 2026 · private contributions now shown on my profile
 
 <img src="./assets/languages.svg" alt="Language core by repository" width="100%"/>
 

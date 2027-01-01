@@ -114,6 +114,14 @@
 <text x="430" y="308" text-anchor="middle" font-size="24">⏳</text>
 <text class="nlabel" x="430" y="352" text-anchor="middle">Countdown</text>
 <text class="nsub" x="430" y="369" text-anchor="middle">wishes + fireworks</text></g>
+<path class="link" d="M600 380 Q330 520 105 585" stroke="#2DD4BF"/>
+<g class="node" style="animation-delay:4.8s">
+<circle cx="105" cy="585" r="34" fill="none" stroke="#2DD4BF" stroke-width="1.5" opacity=".7"><animate attributeName="r" values="30;46;30" dur="3.2s" begin="3.00s" repeatCount="indefinite"/><animate attributeName="opacity" values=".75;0;.75" dur="3.2s" begin="3.00s" repeatCount="indefinite"/></circle>
+<circle cx="105" cy="585" r="29" fill="#06182B" stroke="#2DD4BF" stroke-width="2.2"/>
+<circle cx="105" cy="585" r="29" fill="url(#nodeGlow)"/>
+<text x="105" y="593" text-anchor="middle" font-size="24">🛠</text>
+<text class="nlabel" x="105" y="637" text-anchor="middle">Fixora Academy</text>
+<text class="nsub" x="105" y="654" text-anchor="middle">learn to fix · 3D</text></g>
 <text class="title" x="44" y="58">KENENI OS</text>
 <text class="hud" x="46" y="86">// MY WORLD, ONE CONSTELLATION</text>
 <text class="hud blink" x="1156" y="58" text-anchor="end">● ONLINE</text>
